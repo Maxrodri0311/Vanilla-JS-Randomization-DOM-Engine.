@@ -31,7 +31,7 @@ Permite ingresar una lista de nombres, mostrarlos ordenados alfabéticamente y s
 ## 🚀 Instalación y ejecución
 
 1.  Clonar el repositorio o descargar los archivos:
-   `bash git clone https://github.com/Maxrodri0311/Amigo-Secreto-ONE-.git`
+   `git clone https://github.com/Maxrodri0311/Vanilla-JS-Randomization-DOM-Engine.git`
 
 2.  Abrir el archivo `index.html` en cualquier navegador web.
 
